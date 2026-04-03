@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bordeaux: #8B1A1A;
+  --color-bordeaux-dark: #6B1414;
+  --font-titre: var(--font-playfair);
+  --font-corps: var(--font-lato);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #8B1A1A;
+  color: #ffffff;
+  font-family: var(--font-lato), Arial, sans-serif;
+}
